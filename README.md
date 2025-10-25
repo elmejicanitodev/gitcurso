@@ -1,7 +1,6 @@
-# Welcome to My GitHub Profile! 👋
+# Sobre mí
 
-## About Me
-I'm a developer passionate about coding and creating solutions. My tech journey involves working with various programming languages and technologies.
+Soy desarrollador apasionado por la programación y la creación de soluciones. Mi trayectoria incluye trabajo con varios lenguajes y tecnologías, destacando Python, JavaScript, Lua y MySQL. Aquí comparto proyectos, aprendizajes y herramientas que uso con frecuencia.
 
 ## 🚀 Tech Stack
 
